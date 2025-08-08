@@ -1,0 +1,27 @@
+{
+  "name": "collaborative-coding-platform",
+  "version": "1.0.0",
+  "description": "A comprehensive collaborative coding platform similar to BinarySearch.com",
+  "main": "index.js",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:websocket": "cd backend && npm run dev:websocket",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "build:all": "npm run build:backend && npm run build:frontend",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "coding",
+    "contest",
+    "collaboration",
+    "real-time",
+    "platform"
+  ],
+  "author": "Collaborative Coding Platform Team",
+  "license": "MIT"
+}
